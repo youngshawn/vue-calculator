@@ -36,7 +36,7 @@ test.describe('Vue 3 计算器测试', () => {
   test('减法运算', async ({ page }) => {
     const display = page.locator('.display')
     await page.click('button:has-text("5")')
-    await page.click('button:has-text("-")')
+    await page.click('button:has-text("−")')
     await page.click('button:has-text("2")')
     await page.click('button:has-text("=")')
     await expect(display).toHaveText('3')
@@ -88,7 +88,7 @@ test.describe('Vue 3 计算器测试', () => {
     await page.click('button:has-text("0")')
     await page.click('button:has-text("+")')
     await page.click('button:has-text("5")')
-    await page.click('button:has-text("-")')
+    await page.click('button:has-text("−")')
     await page.click('button:has-text("3")')
     await page.click('button:has-text("=")')
     await expect(display).toHaveText('12')
